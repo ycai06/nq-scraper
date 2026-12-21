@@ -10,3 +10,7 @@ env/
 pyvenv.cfg
 *.crash
 *.ips
+
+# Market data pulled from Yahoo Finance is not redistributable under this repo's license
+data/daily.csv
+data/chains/
