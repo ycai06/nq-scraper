@@ -23,3 +23,7 @@ python src/main.py
 The script updates `data/daily.csv` and saves SPY and QQQ option-chain extracts under `data/chains/`. It only records a new snapshot when today's VIX closing data is available. Data is retrieved via the unofficial Yahoo Finance interface and may be delayed or missing.
 
 The included `data/daily.csv` is a sample historical snapshot from the uploaded project.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
